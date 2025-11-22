@@ -1,0 +1,2 @@
+SLA configuration guide:
+To set up SLAs, go to Settings → SLAs and select response and resolution targets.

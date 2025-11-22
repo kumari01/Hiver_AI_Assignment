@@ -1,0 +1,7 @@
+How to configure automations in Hiver:
+1. Go to Settings → Automations.
+2. Click "Create New Automation".
+3. Select a trigger such as "When email received" or "Status changed".
+4. Add actions like "Assign to user", "Add tag", or "Set status".
+5. Save and enable the automation.
+Automations run instantly unless there is a system-wide delay.

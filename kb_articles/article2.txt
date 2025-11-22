@@ -1,0 +1,3 @@
+Troubleshooting automations delay:
+Automation delays can happen if workload is extremely high.
+If automations run slower than expected, verify queue size under Settings → System Health.

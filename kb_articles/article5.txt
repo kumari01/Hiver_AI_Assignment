@@ -1,0 +1,2 @@
+Creating tags and team categories:
+Admins can create up to 200 tags. Tags can be used to classify emails.

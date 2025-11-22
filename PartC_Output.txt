@@ -1,0 +1,28 @@
+==============================
+Query: How do I configure automations in Hiver?
+Retrieved KB articles:
+ - article1.txt | score: 0.823
+ - article2.txt | score: 0.207
+
+Generated Answer:
+ To configure automations in Hiver, follow these steps:
+1. Go to Settings → Automations.
+2. Click "Create New Automation".
+3. Select a trigger and add actions.
+4. Save and enable the automation.
+
+Confidence score: 100
+
+The context provides a clear step-by-step guide on how to configure automations in Hiver, making it easy to follow and implement.
+
+
+==============================
+Query: Why is CSAT not appearing?
+Retrieved KB articles:
+ - article3.txt | score: 0.692
+ - article4.txt | score: 0.439
+...
+ CSAT is not appearing because it's possible that CSAT surveys are not enabled, or they are not attached to the email closing workflow. Additionally, surveys might be disabled for the shared mailbox.
+
+Confidence score: 80
+(This answer is based on the given knowledge base articles, but it's not a direct quote, so there's a slight margin of uncertainty.)

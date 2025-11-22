@@ -1,0 +1,2 @@
+Performance optimization:
+If email loading is slow, try reducing number of open tabs and clearing cache.

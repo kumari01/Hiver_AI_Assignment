@@ -1,0 +1,3 @@
+How CSAT works:
+CSAT surveys are sent after a conversation is marked Closed.
+The system counts only submitted responses and not survey views.

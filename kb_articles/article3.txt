@@ -1,0 +1,6 @@
+CSAT not appearing on dashboard:
+If CSAT scores are missing from analytics, check the following:
+1. CSAT surveys must be enabled.
+2. Surveys must be attached to email closing workflow.
+3. Surveys should not be disabled for shared mailbox.
+After enabling, processing may take 30–60 minutes.
